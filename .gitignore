@@ -1,0 +1,28 @@
+# Credenciais e configuracoes locais
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+pgpass.conf
+.pgpass
+connections.json
+credentials*
+
+# Documentos privados e pacotes nao revisados
+*consentimento*
+*Consentimento*
+*cnpj-empresa*
+*Documentacao*
+*.zip
+*.bak
+*.dump
+
+# Arquivos temporarios
+~$*
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
