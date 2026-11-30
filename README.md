@@ -1,4 +1,7 @@
 # Pizzol Gesso - Modelagem de Dados e Business Intelligence
+Aluno: Leonardo Ferreira Bernardes de Souza
+RA:26000904
+
 
 Projeto Integrado do curso de **Análise e Desenvolvimento de Sistemas da UNIFEOB**, desenvolvido por **Leonardo Ferreira Bernardes de Souza**, em novembro de 2026.
 
